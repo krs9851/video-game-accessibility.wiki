@@ -1,3 +1,17 @@
-Welcome to the unity-accessibility wiki!
+# Welcome to the unity-accessibility wiki!
 
+We are an open-source collection of accessibility features and tutorials. We are always looking for new collaborators, features, and types of accessibility. Want to contribute? Join us in the github discussions, fork the repository and then make a pull request, or message us at github.wishguardian@gmail.com! Accessibility and disability can be a very personal topic, so respect is paramount. 
 
+If any of our files are not accessible, please let us know and we will fix it! 
+
+## What is disability?
+
+There are several models of disability, ranging from the social model to the medical model to the human rights model. But who **really** counts as disabled? For our project, we focus on anyone who identifies as disabled or having a disability. This can include anyone from people with mental illnesses to wheelchair users to people with chronic illnesses. Of course, just because someone can identify as having a disability, does not mean they have to. 
+
+Is this the _correct_ model of disability? Of course not! There is no right model. But it is the model we will be using. 
+
+We want to help anyone and everyone play games, and do not feel like it is our place to decide who actually needs or deserves help. That being said, the disability community is our priority. Why? Because we (the developers) have disabilities or chronic conditions that need accommodations often ignored. 
+
+## What is accessibility and how does it apply to games?
+
+In our project, accessibility is tied to disability. We are working to make games accessible to the disability community by writing tutorials and making accessibility features open source. 
