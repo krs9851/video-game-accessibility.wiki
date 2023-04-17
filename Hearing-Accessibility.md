@@ -1,5 +1,5 @@
 # What counts as hearing-related accessibility features?
-Hearing accessibility features are any features that deal with sound. I
+Hearing accessibility features are any features that deal with sound.
 
 By following the instructions in this <a href="https://github.com/krs9851/unity-accessibility/tree/main/Hearing%20Accessibility">github repository</a>, you can implement some unity features that improve the hearing accessibility of your game. However, this is not all you will need to do. Some features are game-specific, like multiplayer voice chat. To learn about more hearing accessibility features, we recommend the following resources: 
 <ul>
