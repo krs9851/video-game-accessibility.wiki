@@ -8,7 +8,7 @@ If any of our files are not accessible, please let us know and we will fix it!
 
 There are several models of disability, ranging from the social model to the medical model to the human rights model. But who **really** counts as disabled? For our project, we focus on anyone who identifies as disabled or having a disability. This can include anyone from people with mental illnesses to wheelchair users to people with chronic illnesses. Of course, just because someone can identify as having a disability, does not mean they have to. 
 
-Is this the _correct_ model of disability? Of course not! There is no right model. But it is the model we will be using. 
+Is this the _correct_ model of disability? Of course not! There is no correct model. But it is the model we will be using. 
 
 We want to help anyone and everyone play games, and do not feel like it is our place to decide who actually needs or deserves help. That being said, the disability community is our priority. Why? Because we (the developers) have disabilities or chronic conditions that need accommodations often ignored. 
 
