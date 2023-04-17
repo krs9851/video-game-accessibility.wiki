@@ -13,4 +13,6 @@
   - [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/)
   - [Accessible Player Experiences](https://accessible.games/accessible-player-experiences/)
 
-Have any questions? Contact us at github.wishguardian@gmail.com or start a GitHub discussion! 
+
+***
+Have any questions? Contact us at github.wishguardian@gmail.com or start a GitHub discussion! This is a living project, so we are constantly improving and growing. 
