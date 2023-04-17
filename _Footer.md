@@ -1,0 +1,1 @@
+Is something in the wiki wrong or out of date? Is there something you'd like us to add? Let us know at github.wishguardian@gmail.com! 
