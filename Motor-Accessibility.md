@@ -1,4 +1,5 @@
-#What counts as motor-related accessibility features?
+# What counts as motor-related accessibility features?
+Motor accessibility features are any features that deal with the way users give input. If your game uses only click and point functionality to play, how do users click and point? With a mouse? With a joystick? With a custom controller? There is no right or wrong way to interact with your game, what matters is the experience.   
 
 ## Key Rebinding/Remapping
 [For the basic instructions and definitions, click here.](https://github.com/krs9851/unity-accessibility/tree/main/Motor%20Accessibility)
