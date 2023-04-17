@@ -12,3 +12,5 @@
   - [Can I Play That?](https://caniplaythat.com/category/resources/accessibility-reference-guides/)
   - [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/)
   - [Accessible Player Experiences](https://accessible.games/accessible-player-experiences/)
+
+Have any questions? Contact us at github.wishguardian@gmail.com or start a GitHub discussion! 
