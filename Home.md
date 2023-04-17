@@ -14,4 +14,4 @@ We want to help anyone and everyone play games, and do not feel like it is our p
 
 ## What is accessibility and how does it apply to games?
 
-In our project, accessibility is tied to disability. We are working to make games accessible to the disability community by writing tutorials and making accessibility features open source. 
+In our project, accessibility is tied to disability. We are working to make games accessible to the disability community by writing tutorials and making accessibility features open source. Some of our current sections include: motor accessibility, visual accessibility, hearing accessibility, mental health accessibility, and writing characters with disabilities. All of our sections focus on the diversity of the disabled experience and user customization. 
