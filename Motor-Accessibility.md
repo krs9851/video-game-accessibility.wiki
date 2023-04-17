@@ -1,13 +1,20 @@
-# Key Rebinding/Remapping
+#What counts as motor-related accessibility features?
+
+## Key Rebinding/Remapping
 [For the basic instructions and definitions, click here.](https://github.com/krs9851/unity-accessibility/tree/main/Motor%20Accessibility)
 
-## Definition
+### Definition
+Key rebinding, also known as key remapping, allows users to choose what actions they use to interact with your game. For example, if pressing "A" makes your character jump, key rebinding would allow the player to change the input so "Spacebar" makes the character jump. All keys should have the option to be rebound, including UI keys. For example, if the "Enter" key presses a UI button, players should be able to change that to another key. 
+
+### Why Do This?
+There are many players that benefit from key rebinding. Many of those players benefit for reasons unrelated to accessibility or disability. For example, some players simply prefer using the W, A, S, and D keys to move instead of the arrow keys. But for players with certain disabilities, key rebinding can make the difference between being able to play your game or not. For players with chronic pain, not having to stretch their fingers across a game controller or keyboard could help reduce the pain associated with playing your game. For players with limb differences, being able change the keys to be accessible with only one hand or certain fingers could allow for more accuracy and speed when playing. For players with tremors, having keys farther apart could help prevent mistyping and performing unintended actions.  
 
 
-## Required Knowledge
+### Required Knowledge
+Before trying this, you should have a basic understanding of the Unity Editor, C#, and Unity's new Input System.
 
 
-## Expanded Steps
+### Expanded Steps
 <ol>
 
 <li>Install the new <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@1.5/manual/index.html">Input System</a>
