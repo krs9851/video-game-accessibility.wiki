@@ -1,6 +1,14 @@
 # What counts as motor-related accessibility features?
 Motor accessibility features are any features that deal with the way users give input. If your game uses only click and point functionality to play, how do users click and point? With a mouse? With a joystick? With a custom controller? There is no right or wrong way to interact with your game, what matters is the experience.   
 
+By following the instructions in this github repository, you can implement some unity features that improve the motor accessibility of your game. However, this is not all you will need to do. Some features are game-specific, like key smashing or keyboard-only modes. To learn about more motor accessibility features, we recommend the following resources: 
+<ul>
+<li><a href="https://caniplaythat.com/2019/07/04/basic-accessibility-options-for-mobility/">Can I Play That?</a></li>
+<li><a href="https://gameaccessibilityguidelines.com/">Game Accessibility Guidelines</a></li>
+</ul>
+
+If you have more motor accessibility features (or accessibility features in general) that you want to make open source, feel free to make a pull request from a repository fork and we will happily review and add it! You can also use github discussions to ask any questions or suggest additions. 
+
 ## Key Rebinding/Remapping
 [For the basic instructions and definitions, click here.](https://github.com/krs9851/unity-accessibility/tree/main/Motor%20Accessibility)
 
