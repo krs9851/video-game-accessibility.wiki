@@ -20,7 +20,7 @@ There are many players that benefit from key rebinding. Many of those players be
 
 
 ### Required Knowledge
-Before trying this, you should have a basic understanding of the Unity Editor, C#, and Unity's new Input System.
+Before trying this, you should have a basic understanding of the Unity Editor, C#, UI game objects, and Unity's new Input System.
 
 
 ### Expanded Steps
