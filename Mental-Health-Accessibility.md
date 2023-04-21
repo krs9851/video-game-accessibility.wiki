@@ -21,10 +21,21 @@ Themes that need content warnings:
 [For the basic instructions and definitions, click here.](https://github.com/krs9851/unity-accessibility/tree/main/Mental%20Health%20Accessibility)
 
 ### Definition
-While content warnings tell a player what will be shown, a content suppression system actually changes the content shown to make it safer to consume. 
+
+While content warnings tell a player what will be shown, a content suppression system actually changes the content shown to make it safer to consume. There are three different options that the player can see: the original sensitive content, the summation of the original sensitive content, and no sensitive content at all. You will have to write the original content and summation, but the functions to change the content has already been written. 
+
+All of this is controlled in Ink, a narrative scripting language that connects to Unity. Of course, as long as you use Ink, you do not have to integrate with Unity at all. You will be able to decide what sensitive content categories are applicable to your game, and make variables representing that. 
 
 ### Why Do This?
 
+Not only does this helps players with mental illnesses like PTSD and OCD, it also gives your game more flexibility. For example, a trans person may want to play a game about the trans experience, but does not want to read about transphobia. This content suppression system will allow that, without compromising your original game experience. In addition, if you turn the content suppression on, it can also allow you to showcase your game in more kid-friendly spaces. 
+
+However, even if this only helps a small percentage of your players, it is still important. Not all games can be safe for everyone, but it should be safe for those who want to consume the overarching content of your game. 
+
 ### Required Knowledge
+
+This tutorial is not meant to teach you Ink. [To learn Ink, click here.](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md) It is also not meant to teach you how to use Ink in Unity. [To learn how to integrate Ink with Unity, click here.](https://videlais.com/2019/07/08/unity-ink-part-1-importing-and-testing/) 
+
+Once you understand the basics of Ink and Unity integration, you are ready to learn how to create a content suppression system. 
 
 ### Expanded Steps
