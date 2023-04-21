@@ -4,6 +4,7 @@ This is a section dedicated to keep a record of what disability means to the gam
 
 The format should go something like this:
 <br />
+<br />
 "[Quote]" - [username, pronouns]
 <br />
 or 
