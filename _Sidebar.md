@@ -22,6 +22,13 @@
 
 <br />
 
+<li><a href="https://github.com/krs9851/unity-accessibility/wiki/Mental-Health-Accessibility">Mental Health Accessibility</a>
+<ul>
+<li><a href="https://github.com/krs9851/unity-accessibility/wiki/Mental-Health-Accessibility#content-supression--summarization">How to implement content modification with Ink</a></li>
+</ul></li>
+
+<br />
+
 <li><a href="https://github.com/krs9851/unity-accessibility/wiki/Motor-Accessibility">Input / Motor Accessibility</a>
 <ul>
 <li><a href="https://github.com/krs9851/unity-accessibility/wiki/Motor-Accessibility#expanded-steps">How to implement key rebinding / remapping</a></li>
