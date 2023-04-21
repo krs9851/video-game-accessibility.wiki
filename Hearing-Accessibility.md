@@ -15,9 +15,13 @@ By following the instructions in this <a href="https://github.com/krs9851/unity-
 
 Closed captions and volume control are two separate systems, but we find that it is easier to implement both at once. 
 
-Captions are text versions of sound-based information. Try not to describe the sound, instead describe what the sound means. For example, a player snoring would be represented by [person snoring], instead of [sound of rhythmic grumbling]. A player should be able to enable or disable the closed captions, although we recommend having them enabled in the beginning. All sound-based information should be available to the player. That being said, not all sound-based information is equally important. Having critical information in bold, or being able to disable non-critical closed captions, is very important. 
+Captions are text versions of sound-based information. Try not to describe the sound, instead describe what the sound means. For example, a player snoring would be represented by [person snoring], instead of [sound of rhythmic grumbling]. A player should be able to enable or disable the closed captions, although we recommend having them enabled in the beginning. 
 
-Volume control is the way the player can customize what sounds plays at what volume. Your volume controls should allow the player to change the volume between 0 and 200 percent of its original value. For example, if an audio source usually plays at a volume of 0.5, changing it to 200% would change the volume to 1. If an audio source plays at a volume of 0.4, changing it to 50% would change it to a volume of 0.2. Like closed captions, having different volume controls for critical and non-critical sounds is important. You should have a overarching volume control that changes all volume, and then options to independently control different sound types. 
+All sound-based information should be available to the player. That being said, not all sound-based information is equally important. Having critical information in bold, or being able to disable non-critical closed captions, is very important. 
+
+Volume control is the way the player can customize what sounds plays at what volume. Your volume controls should allow the player to change the volume between 0 and 200 percent of its original value. For example, if an audio source usually plays at a volume of 0.5, changing it to 200% would change the volume to 1. If an audio source plays at a volume of 0.4, changing it to 50% would change it to a volume of 0.2. 
+
+Like closed captions, having different volume controls for critical and non-critical sounds is important. You should have a overarching volume control that changes all volume, and then options to independently control different sound types. 
 
 ### Why Do This?
 
