@@ -1,8 +1,18 @@
+## Summary
+
+* Feel free to collaborate on this project
+  - Join us in the github discussions, fork the repository and then make a pull request, or message us at github.wishguardian@gmail.com
+* This project focuses on anyone who identifies as disabled or having a disability
+* Game accessibility is about removing barriers that prevent people from fully interacting with your game
+  - Your creative vision won't be for everyone, but should be available to anyone who wants to experience it
+  - Disability is a wide and varied human experience
+
 # Welcome to the unity-accessibility wiki!
 
 We are an open-source collection of accessibility features and tutorials. We are always looking for new collaborators, features, and types of accessibility. Want to contribute? Join us in the github discussions, fork the repository and then make a pull request, or message us at github.wishguardian@gmail.com! Accessibility and disability can be a very personal topic, so respect is paramount. 
 
 If any of our files are not accessible, please let us know and we will fix it! 
+
 
 ## What is disability?
 
@@ -22,11 +32,3 @@ In our project, accessibility is tied to disability. We are working to make game
 
 All of our sections focus on the diversity of the disabled experience and user customization. Disability is not a monolith, so allowing users to customize as much as possible is important. That being said, we recommend having certain modes to simplify the initial menu and then all options in an advanced menu. For example, a dyslexia friendly mode may be changing the font to Open Dyslexic and text size to 125%. But that doesn't work for all people with dyslexia, so being able to have more font and size options would be essential. 
 
-## Summary
-
-* Feel free to collaborate on this project
-  - Join us in the github discussions, fork the repository and then make a pull request, or message us at github.wishguardian@gmail.com
-* This project focuses on anyone who identifies as disabled or having a disability
-* Game accessibility is about removing barriers that prevent people from fully interacting with your game
-  - Your creative vision won't be for everyone, but should be available to anyone who wants to experience it
-  - Disability is a wide and varied human experience
