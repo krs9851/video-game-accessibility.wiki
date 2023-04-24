@@ -2,7 +2,7 @@
 
 ## Summary
 
-Representation is important. Disability is a part of the extensive array of human diversity, and a natural part existence for many people.
+Representation is important. Disability is a part of the extensive array of human diversity, and a natural part existence for many people. 
 
 When Writing Disability...
 <ul>
@@ -38,6 +38,17 @@ When Writing Disability...
 
 ## Why?
 
+<p>Disability is not rare, and is an important part of human diversity. <a href="https://www.cdc.gov/media/releases/2018/p0816-disability.html">According to the CDC, 1 in 4 US citizens has a disability.</a> Writing accurate and complex characters with disabilities is not a charitable or heroic act, it simply reflects the world we live in.</p> 
+
+<p>That being said, disability is often miss or under represented in media. <a href="https://cdn-cf.glaad.org/sites/default/files/GLAAD%20-%20202021%20WHERE%20WE%20ARE%20ON%20TV.pdf">In television, 3.5 percent of characters present have a disability</a>, when it should be closer to 25 percent. 
+
 ## How?
+
+### Outside Resources
+<ul>
+<li><a href="https://wid.org/wp-content/uploads/2022/09/DisabilityEbook_accessible_final.pdf">Authentic portrayals of people with disabilities</li>
+</ul>
+
+### Disability Etiquette
 
 
