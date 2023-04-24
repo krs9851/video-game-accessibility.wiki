@@ -82,7 +82,7 @@ When Writing Disability...
 
 <li>All people with disabilities are desperate for a cure
 <ul>
-<li>While a cure is universally desired for some disabilities, like cancer, a cure and the search for a cure can be worse than the negative aspects of the disability itself</li>
+<li>While a cure can be desired by some people with disabilities, a cure and the search for a cure can be worse than the negative aspects of the disability itself</li>
 <li>Some people with disabilities do not want a cure at all, even if one was easy to obtain</li>
 <li>If you do "fix" a disability, how does that impact the person? What are the negative aspects of the "fix"? What do you have to do to maintain it? There should be no such thing as a perfect "fix"</li>
 </ul>
