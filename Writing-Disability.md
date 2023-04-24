@@ -60,10 +60,12 @@ When Writing Disability...
 
 <br />
 
-<li>Mobility aides (like wheelchairs and canes) are negative and should only be used as a last resort
+<li>Mobility aides (like wheelchairs and canes) or other assistive technology are negative and should only be used as a last resort
 <ul>
 <li>Mobility aides can allow someone to more fully interact with the world</li>
 <li>Some people need different mobility aides depending on their symptoms. This does not invalidate their disability experience</li>
+<li>AAC (Augmentative and Alternative Communication) is just as valid as any other way of communicating</li>
+<li>There is no "right" way to interact with the world around you</li>
 </ul>
 </li>
 
@@ -98,7 +100,7 @@ When Writing Disability...
 
 <br />
 
-<li>Disability is not a mystical punishment or sign of misfortune</li>
+<li>Disability is not a mystical punishment, sign of misfortune, or burden on the community</li>
 
 </ul>
 </details>
@@ -107,11 +109,101 @@ When Writing Disability...
 
 ### Disability Etiquette
 
-Just like there is no right way to define disability, there is no right way to discuss disability. 
+<p>Just like there is no right way to define disability, there is no right way to discuss disability. Some people prefer person first language: "people with disabilities". Other people prefer identity first language: "disabled people". That being said, it is generally offensive to say "the disabled".</p>
+
+<p>So how can you tell what's personal preference, what's generally accepted, and what's dependent on the individual disability?</p>
+
+<p>Research!</p>
+
+<details>
+<summary>Some rules to research...</summary>
+
+<br />
+
+<ul>
+<li>Listen to the people who have a specific disability, not the people around them (ex. caregivers, family members, doctors)
+<ul>
+<li>How a disability impacts the people around the disabled person is not as important as how the disability impacts the disabled person</li>
+<li>Listening is important, believing the people you are listening to is even more important. You are here to amplify voices, not speak over them</li>
+</ul>
+</li>
+
+<br />
+
+<li>Listen to people from diverse backgrounds when learning about a specific disability
+<ul>
+<li>Disability can be impacted by a variety of factors. This includes ethnicity, religion, gender and gender presentation, sexual orientation, age, and income level.</li>
+<li>Certain groups are more often to be demonized or shown to be incapable because of their disability. Make sure you are not accidentally playing into racial, gender, religious, or income stereotypes</li>
+</ul>
+</li>
+
+<br />
+
+<li>Fact check all information, especially from organizations who are dedicated to eradicating a disability
+<ul>
+<li>Is the organization led by people who have that disability?</li>
+<li>Where does the money go to that this organization raises?</li>
+<li>Does their narrative match the narrative of most people with that disability?</li>
+<li>Are they trying to bring awareness? Acceptance? Prevention? Removal of individuals from society?</li>
+</ul>
+</li>
+
+</ul>
+
+</details>
+
+<details>
+<summary>Some general rules...</summary>
+
+<br />
+
+<ul>
+
+<li>Disability is not a taboo conversation. That being said...
+<ul>
+<li>Do not ask intrusive questions to strangers</li>
+<li>Do not ask for proof of someone's disability status or medical history</li>
+<li>Do not assume someone's disability status. Do not assume someone's ability to do something based on their disability status. In fact, try to assume nothing</li>
+</ul>
+</li>
+
+<br />
+
+<li>No euphemisms for disability
+<ul>
+<li>Very few people prefer being called "special needs", "handi-capable", "differently abled", or other euphemisms</li>
+<li>Disability is not a bad word</li>
+</ul>
+</li>
+
+<br />
+
+<li>Disabled adults are not children, they are adults with a disabilty
+<ul>
+<li>Do not infantilize people with disabilities</li>
+<li>Having different needs than an abled adult does not suddenly make a disabled adult a child again</li>
+</ul>
+</li>
+
+<br />
+
+<li>People with disabilities are not inspiring for existing or "overcoming their disability" when they do things
+<ul>
+<li>Overcoming your disability is a harmful narrative that makes it seem like a disability is inherently negative and something that needs to be fought</li>
+<li>You do not do something "despite" your disability, you do something "with" your disability</li>
+<li>"Inspiration porn" is not disability representation, because it is not for those with disabilities</li> 
+</ul>
+</li>
+
+</ul>
+
+</details>
 
 ### Outside Resources
 <ul>
 <li><a href="https://wid.org/wp-content/uploads/2022/09/DisabilityEbook_accessible_final.pdf">Authentic portrayals of people with disabilities</li>
+<li><a href="https://www.gov.uk/government/publications/inclusive-communication/inclusive-language-words-to-use-and-avoid-when-writing-about-disability">Inclusive Language</a></li>
+<li><a href="https://www.boia.org/blog/a-quick-style-guide-for-writing-disability-focused-content">A Quick Style Guide for Writing Disability-Focused Content</a></li>
 </ul>
 
 
