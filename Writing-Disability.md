@@ -43,7 +43,7 @@ When Writing Disability...
 <p>That being said, disability is often miss or under represented in media. Disability should not be an afterthought or plot device.</p>
 
 <details>
-<summary>Some examples of harmful stereotypes include</summary>
+<summary>Some examples of harmful stereotypes include... (Click to expand)</summary>
 <ul>
 
 <br />
@@ -116,7 +116,7 @@ When Writing Disability...
 <p>Research!</p>
 
 <details>
-<summary>Some rules of researching...</summary>
+<summary>Some rules of researching... (Click to expand)</summary>
 
 <br />
 
@@ -153,7 +153,7 @@ When Writing Disability...
 </details>
 
 <details>
-<summary>Some general rules...</summary>
+<summary>Some general rules... (Click to expand)</summary>
 
 <br />
 
