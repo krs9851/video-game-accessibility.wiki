@@ -11,7 +11,7 @@ When Writing Disability...
 <li>People with disabilities are just that, people. With both positive and negative aspects of their lives</li>
 <li>Disability contains a wide array of different conditions
 <ul>
-<li>Some of those conditions have positive aspects, like deafness and the Deaf Community. Other conditions, like cancer or epilepsy, are predominantly negative</li>
+<li>Many of those conditions have positive aspects, like deafness and the Deaf Community</li>
 <li>Even if the disability aspect of someone's life is primarily a negative experience, that does not make the entirety of their life a negative experience</li>
 </ul>
 </ul>
