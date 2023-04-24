@@ -40,6 +40,7 @@
 <br />
 <ul>
 <li><a href="https://github.com/krs9851/unity-accessibility/wiki/Disability-Culture">Disability Culture and Games</a></li>
+<li><a href="https://github.com/krs9851/unity-accessibility/wiki/Writing-Disability">Writing Disability Storylines</a></li>
 </details>
 
 <details>
