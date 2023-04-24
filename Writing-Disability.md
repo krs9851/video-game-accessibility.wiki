@@ -116,7 +116,7 @@ When Writing Disability...
 <p>Research!</p>
 
 <details>
-<summary>Some rules to research...</summary>
+<summary>Some rules of researching...</summary>
 
 <br />
 
