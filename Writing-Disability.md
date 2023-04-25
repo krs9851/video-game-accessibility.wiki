@@ -100,7 +100,8 @@ When Writing Disability...
 
 <br />
 
-<li>Disability is not a mystical punishment, sign of misfortune, or burden on the community</li>
+<li>Disability is a mystical punishment, sign of misfortune, or burden on the community
+</li>
 
 </ul>
 </details>
