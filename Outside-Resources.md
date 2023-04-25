@@ -8,6 +8,7 @@ Here is a compilation of different resources about disability and accessibility.
 <ul>
 <li><a href="https://www.who.int/health-topics/disability#tab=tab_1">Disability according to the World Health Organization</a></li>
 <li><a href="https://www.cdc.gov/ncbddd/disabilityandhealth/disability.html">Disability according to the CDC</a></li>
+<li><a href="https://www.ada.gov/topics/intro-to-ada/">Disability according to the ADA</a></li>
 </ul>
 
 ## What is Accessibility
