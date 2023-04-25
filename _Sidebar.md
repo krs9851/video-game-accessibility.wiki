@@ -47,9 +47,7 @@
 <summary>Outside Resources</summary>
 <br />
 <ul>
-<li><a href="https://caniplaythat.com/category/resources/accessibility-reference-guides/">Can I Play That?</a></li>
-<li><a href="https://gameaccessibilityguidelines.com/">Game Accessibility Guidelines</a></li>
-<li><a href="https://accessible.games/accessible-player-experiences/">Accessible Player Experiences</a></li>
+<li><a href="https://github.com/krs9851/unity-accessibility/wiki/Outside-Resources">Links to Outside Resources</a></li>
 </ul>
 </details>
 
