@@ -4,6 +4,12 @@ Here is a compilation of different resources about disability and accessibility.
 
 ## What is Disability
 
+### Defining Disability
+<ul>
+<li><a href="https://www.who.int/health-topics/disability#tab=tab_1">Disability according to the World Health Organization</a></li>
+<li><a href="https://www.cdc.gov/ncbddd/disabilityandhealth/disability.html">Disability according to the CDC</a></li>
+</ul>
+
 ## What is Accessibility
 
 ## Applying Disability and Accessibility to Game Mechanics
@@ -23,5 +29,6 @@ Here is a compilation of different resources about disability and accessibility.
 <li><a href="https://wid.org/wp-content/uploads/2022/09/DisabilityEbook_accessible_final.pdf">Authentic portrayals of people with disabilities</a></li>
 <li><a href="https://www.gov.uk/government/publications/inclusive-communication/inclusive-language-words-to-use-and-avoid-when-writing-about-disability">Inclusive Language</a></li>
 <li><a href="https://www.boia.org/blog/a-quick-style-guide-for-writing-disability-focused-content">A Quick Style Guide for Writing Disability-Focused Content</a></li>
+<li><a href="https://www.npr.org/2022/08/08/1115682836/how-to-talk-about-disability-sensitively-and-avoid-ableist-tropes">How to talk about disability sensitively and avoid ableist tropes</a></li>
 </ul>
 
