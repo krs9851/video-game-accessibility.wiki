@@ -17,7 +17,11 @@ Here is a compilation of different resources about disability and accessibility.
 
 ### All Disabilities
 <ul>
-<li><a href="https://caniplaythat.com/category/resources/accessibility-reference-guides/">Can I Play That?</a></li>
+<li><a href="https://caniplaythat.com/category/resources/accessibility-reference-guides/">Can I Play That?</a>
+<ul>
+<li><i>Can I Play That?</i> is a resource made by disabled people reviewing video games and coming up with guidelines for improving future games</li>
+</ul>
+</li>
 <li><a href="https://gameaccessibilityguidelines.com/">Game Accessibility Guidelines</a></li>
 <li><a href="https://accessible.games/accessible-player-experiences/">Accessible Player Experiences</a></li>
 </ul>
