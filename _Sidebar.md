@@ -50,6 +50,7 @@
 <li><a href="https://caniplaythat.com/category/resources/accessibility-reference-guides/">Can I Play That?</a></li>
 <li><a href="https://gameaccessibilityguidelines.com/">Game Accessibility Guidelines</a></li>
 <li><a href="https://accessible.games/accessible-player-experiences/">Accessible Player Experiences</a></li>
+</ul>
 </details>
 
 
