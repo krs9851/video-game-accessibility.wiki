@@ -25,7 +25,9 @@
 
 ### Why Do This?
 
-<p>
+<p>Having changeable font is important to a variety of disabilities, including low vision, blindness, dyslexia, and other reading-based disabilities. If your font is hyper-stylized, it can even be difficult for people without disabilities to read it.</p>
+
+<p>No matter your game's type, you will have to spend a lot of time on your game's written content. If a player cannot read that content, then they cannot appreciate the time and effort you put in. Changing font is a limited amount of work, for a big reward.</p>
 
 ### Required Knowledge
 
