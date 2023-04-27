@@ -102,16 +102,3 @@
 </li>
 
 </ol>
-    
-        
-
-    
-    Make an empty gameObject and attach the FontManager script. Give it the fonts you chose in the proper order
-        Make sure that the order for Fonts Pro and Fonts are the same
-    Use the [Dropdown prefab](https://github.com/krs9851/video-game-accessibility/blob/main/Visual%20Accessibility/ChangingFont/Assets/Prefabs/Dropdown.prefab) as an example for how to set up the dropdown that changes font options
-        We do not recommend having the scipt FontManager.cs attached to your dropdown, that was just to showcase how to format the script
-        The dropdown options should correspond to the font types you chose and imported. (ex. pixel font, sans-serif, dyslexia friendly, etc)
-        Make sure the order in the dropdown matches the order for Fonts Pro and Fonts in FontManager.cs
-        When OnValueChanged is called for the dropdown, it should call the ChangeFont function of FontManager.cs
-    Call the SceneChange function of FontManager.cs every time the scene changes
-    Call the Register function of FontManager.cs every time a canvas gameObject is spawned in the scene, and pass in the canvas
