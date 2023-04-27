@@ -25,7 +25,11 @@ Like closed captions, having different volume controls for critical and non-crit
 
 ### Why Do This?
 
-Having closed captions and volume controls are very important for a variety of disabilities. For example, people with sensory overload may benefit from silencing unnecessary sounds and turning on closed captions instead. People who are Deaf or Hard of Hearing may need closed captions to fully experience or understand your game. For people who have low vision or blindness, enhancing the volume of critical sounds and lowering the volume of non-critical sounds may help them interact with the important parts of the game. Remember, there is no correct way to understand and interact with your game's sound-based information. 
+<p>Having closed captions and volume controls are very important for a variety of disabilities.</p> 
+
+<p>For example, people with sensory overload may benefit from silencing unnecessary sounds and turning on closed captions instead. People who are Deaf or Hard of Hearing may need closed captions to fully experience or understand your game. For people who have low vision or blindness, enhancing the volume of critical sounds and lowering the volume of non-critical sounds may help them interact with the important parts of the game.</p> 
+
+<p>Remember, there is no correct way to understand and interact with your game's sound-based information.</p>
 
 
 ### Required Knowledge
