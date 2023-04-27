@@ -31,4 +31,87 @@
 
 ### Required Knowledge
 
+<p>Before trying this, you should have a basic understanding of the Unity Editor, C#, and UI game objects.</p>
+
 ### Expanded Steps
+
+<p>Steps:</p>
+
+<ol>
+<li>Decide what your original, sans-serif, and dyselxia friendly fonts will be
+<ul>
+<li>You are not limited to three different fonts</li>
+<li>Import those fonts into your project and, optionally, <a href="https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/manual/FontAssetsCreator.html">make TextMeshPro versions of the .otf files</a>
+<ul>
+<li>If you only use Text components, you do not need to make a TextMeshPro font asset. Otherwise, you need a TextMeshPro font asset for each of the different fonts</li> 
+</ul>
+</li>
+</ul>
+</li>
+
+<br />
+
+<li>Import the <a href="https://github.com/krs9851/video-game-accessibility/blob/main/Visual%20Accessibility/changingfontpackage.unitypackage">changingfontpackage.unitypackage</a> or download the <a href="https://github.com/krs9851/video-game-accessibility/blob/main/Visual%20Accessibility/ChangingFont/Assets/_Scripts/FontManager.cs">FontManager.cs</a> script into your own project
+<ul>
+<li>The FontManager.cs script manages font changes for all of the gameObjects in the current scenes</li>
+<li>The FontManager.cs script should always exist to change fonts as scenes change</li>
+<li>All canvases must be able to call the Register function when they spawn. You can use <a href="http://www.unitygeek.com/unity_c_singleton/">Singleton functionality</a> to do this</li>
+<li>When a scene is loaded or unloaded, the SceneChange function must be called</li>
+</ul>
+</li>
+
+<br />
+
+<li>Make an empty gameObject and attach the FontManager.cs script. Give it the fonts you chose in the proper order
+<ul>
+<li>Your original font should be the top font of FontsPro and Fonts in the editor. All other fonts can be in any order, but must stay consistent</li>
+<li>The order of fonts in the FontsPro and Fonts serialized variables must stay consistent between them. For example, FontsPro would be original, sans-serif, dyslexia friendly and Fonts would be original, sans-serif, dyslexia friendly</li>
+</ul>
+</li>
+
+<br />
+
+<li>Use the <a href="https://github.com/krs9851/video-game-accessibility/blob/main/Visual%20Accessibility/ChangingFont/Assets/Prefabs/Dropdown.prefab">Dropdown prefab</a> as an example for how to set up the dropdown that changes font options
+<ul>
+<li>You will need a dropdown that contains font names or categories in the same order as FontsPro and Fonts in the FontManager.cs editor</li>
+<li>Do not have the scipt FontManager.cs attached to your dropdown, unless you have skipped step 3</li>
+<li>When OnValueChanged is called for the dropdown, it should call the ChangeFont function of FontManager.cs
+<ul>
+<li>The value of the dropdown will correspond to the index of FontsPro and Fonts</li>
+</ul>
+</li>
+</ul>
+</li>
+
+<br />
+
+<li>Call the SceneChange function of FontManager.cs every time the scene changes
+<ul>
+<li>Every time a scene is loaded or unloaded, the text that exists changes, and therefore the fonts must be changed</li>
+<li>The font will change even for text objects that are inactive</li>
+</ul>
+</li>
+
+<br />
+
+<li>Call the Register function of FontManager.cs every time a canvas or text (including TextMeshPro) gameObject is spawned in the scene, and pass in the canvas or text gameObject
+<ul>
+<li>If you spawn in a gameObject that contains or is a text gameObject object (ex. canvas, button, TextMeshPro element), it must call Register</li>
+<li>Spawning a gameObject means calling the Spawn function, not just setting a gameObject to active. All gameObjects originally in the scenes loaded, active or inactive, have their font changed</li>
+</ul>
+</li>
+
+</ol>
+    
+        
+
+    
+    Make an empty gameObject and attach the FontManager script. Give it the fonts you chose in the proper order
+        Make sure that the order for Fonts Pro and Fonts are the same
+    Use the [Dropdown prefab](https://github.com/krs9851/video-game-accessibility/blob/main/Visual%20Accessibility/ChangingFont/Assets/Prefabs/Dropdown.prefab) as an example for how to set up the dropdown that changes font options
+        We do not recommend having the scipt FontManager.cs attached to your dropdown, that was just to showcase how to format the script
+        The dropdown options should correspond to the font types you chose and imported. (ex. pixel font, sans-serif, dyslexia friendly, etc)
+        Make sure the order in the dropdown matches the order for Fonts Pro and Fonts in FontManager.cs
+        When OnValueChanged is called for the dropdown, it should call the ChangeFont function of FontManager.cs
+    Call the SceneChange function of FontManager.cs every time the scene changes
+    Call the Register function of FontManager.cs every time a canvas gameObject is spawned in the scene, and pass in the canvas
