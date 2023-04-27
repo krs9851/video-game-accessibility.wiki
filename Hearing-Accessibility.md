@@ -34,7 +34,7 @@ Like closed captions, having different volume controls for critical and non-crit
 
 ### Required Knowledge
 
-Before trying this, you should have a basic understanding of the Unity Editor, C#, <a href="https://gamedevbeginner.com/scriptable-objects-in-unity/">Scriptable Objects</a>, Enums, and UI game objects.
+Before trying this, you should have a basic understanding of the Unity Editor, C#, <a href="https://gamedevbeginner.com/scriptable-objects-in-unity/">Scriptable Objects</a>, Enums, <a href="http://www.unitygeek.com/unity_c_singleton/">Singleton</a>, and UI game objects.
 
 ### Expanded Steps
 <ol>
