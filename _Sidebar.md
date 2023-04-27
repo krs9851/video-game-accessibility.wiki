@@ -33,6 +33,14 @@
 <ul>
 <li><a href="https://github.com/krs9851/unity-accessibility/wiki/Motor-Accessibility#expanded-steps">How to implement key rebinding / remapping</a></li>
 </ul></li>
+
+<br />
+
+<li><a href="https://github.com/krs9851/video-game-accessibility/wiki/Visual-Accessibility">Visual Accessibility</a>
+<ul>
+<li><a href="https://github.com/krs9851/video-game-accessibility/wiki/Visual-Accessibility#expanded-steps">How to implement font adjusting</a></li>
+</ul></li></ul>
+
 </details>
 
 <details>
